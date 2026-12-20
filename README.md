@@ -5,6 +5,7 @@ A project repository for animal.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `animal.py`
 - `furry/`
 - `fury/`
